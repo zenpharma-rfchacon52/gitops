@@ -2,7 +2,7 @@ replicaCount: 1
 fullnameOverride: api-gateway
 image:
   repository: 767397937300.dkr.ecr.us-east-1.amazonaws.com/api-gateway
-  tag: sha-3da178c
+  tag: sha-1b294fc
   pullPolicy: Always
 service:
   type: ClusterIP
