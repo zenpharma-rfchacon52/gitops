@@ -26,9 +26,9 @@ resources:
     cpu: 200m
     memory: 128Mi
 autoscaling:
-  enabled: false
-  minReplicas: 2
-  maxReplicas: 3
+  enabled: true 
+  minReplicas: 3
+  maxReplicas: 4
   targetCPUUtilizationPercentage: 70
 livenessProbe:
   path: /
