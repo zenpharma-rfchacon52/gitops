@@ -2,7 +2,7 @@ replicaCount: 1
 fullnameOverride: qc-service
 image:
   repository: 767397937300.dkr.ecr.us-east-1.amazonaws.com/qc-service
-  tag: sha-9791f17 # CI overwrites this on first successful build
+  tag: sha-3da178c # CI overwrites this on first successful build
   pullPolicy: Always
 service:
   type: ClusterIP
