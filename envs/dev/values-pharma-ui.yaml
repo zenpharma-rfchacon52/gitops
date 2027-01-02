@@ -1,4 +1,4 @@
-replicaCount: 1
+replicaCount: 2
 fullnameOverride: pharma-ui
 image:
   repository: 767397937300.dkr.ecr.us-east-1.amazonaws.com/pharma-ui
